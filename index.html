@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestion de Parking</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>🚗 Gestion du Parking</h1>
+
+    <form id="form-ajout-voiture">
+        <h3>Ajouter une voiture</h3>
+        <input type="text" id="input-plaque" placeholder="Plaque (ex: AA-123-BB)" required>
+        <input type="text" id="input-modele" placeholder="Modèle (ex: Tesla Model 3)" required>
+        <input type="text" id="input-place" placeholder="Numéro de place (ex: P-05)" required>
+        <button type="submit">Garer la voiture</button>
+    </form>
+
+    <hr>
+
+    <h2>Places occupées</h2>
+    <div id="liste-voitures">
+        </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
